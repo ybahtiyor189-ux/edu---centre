@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Stanford - O‘quv markazi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Stanford Center</h1>
+        <p>Sizning bilim markazingiz!</p>
+    </header>
+
+    <nav>
+        <a href="#courses">Kurslar</a> |
+        <a href="#about">Biz haqimizda</a> |
+        <a href="#contact">Aloqa</a>
+    </nav>
+
+    <section id="courses">
+        <h2>Kurslarimiz</h2>
+        <ul>
+            <li>Ingliz tili</li>
+            <li>tez fursat ichida IELTS va Cefr dan yuqori bal olish </li>
+            <li>kids english</li>
+        </ul>
+    </section>
+
+    <section id="about">
+        <h2>Biz haqimizda</h2>
+        <p>Stanford o‘quv markazi 2025-yildan beri o‘quvchilarga yuqori sifatli ta’lim berib kelmoqda.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Aloqa</h2>
+        <p>📞 Telefon: +998 99 087 82 16</p>
+        <p>📍 Manzil: Toytepa, Nurafshon shahri</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Edu Center. Barcha huquqlar himoyalangan.</p>
+    </footer>
+</body>
+</html>
+<head>
+  <meta charset="UTF-8">
+  <title>O'quv markazi</title>
+  <link rel="stylesheet"
+href="style.css">
+</head>
